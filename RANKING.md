@@ -1,5 +1,5 @@
 # 🏆 Рейтинг рабочих IPTV-листов
-_Обновлено: 2026-12-16 16:45:56 UTC_
+_Обновлено: 2026-12-17 12:29:29 UTC_
 
 ## 🇷🇺 Топ русскоязычных листов
 | # | Название | Регион | Каналов | Рус.% | Рейтинг | Плейлист | EPG |
@@ -17,22 +17,22 @@ _Обновлено: 2026-12-16 16:45:56 UTC_
 ## 🌍 Полный рейтинг (25 источников)
 | # | Название | Регион | Каналов | Рус.% | Рейтинг | Плейлист | EPG |
 |---|----------|--------|--------:|------:|--------:|----------|-----|
-| 1 | iptv-org · Все каналы (мир) | Мир | 11548 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/index.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 2 | iptv-org · Категория: Спорт | Мир | 532 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/categories/sports.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 3 | iptv-org · Категория: Новости | Мир | 1080 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/categories/news.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 4 | iptv-org · Категория: Кино | Мир | 759 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/categories/movies.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 5 | iptv-org · Категория: Музыка | Мир | 784 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/categories/music.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 6 | iptv-org · США | US | 1539 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/countries/us.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 7 | iptv-org · Язык: Русский | RU | 594 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/languages/rus.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 1 | iptv-org · Все каналы (мир) | Мир | 11532 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/index.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 2 | iptv-org · Категория: Спорт | Мир | 536 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/categories/sports.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 3 | iptv-org · Язык: Русский | RU | 594 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/languages/rus.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 4 | iptv-org · Категория: Новости | Мир | 1083 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/categories/news.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 5 | iptv-org · Категория: Кино | Мир | 754 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/categories/movies.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 6 | iptv-org · Категория: Музыка | Мир | 782 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/categories/music.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 7 | iptv-org · США | US | 1538 | 0 | 87 | [m3u](https://iptv-org.github.io/iptv/countries/us.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
 | 8 | iptv-org src · Россия (raw) | RU | 536 | 15 | 87 | [m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 9 | Free-TV/IPTV · Мир (HD) | Мир | 2190 | 5 | 87 | [m3u](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8) | [epg](https://iptvx.one/epg/epg.xml.gz) |
-| 10 | iptv-org src · США (raw) | US | 1189 | 0 | 87 | [m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 11 | iptv-org · Категория: Детям | Мир | 456 | 0 | 86 | [m3u](https://iptv-org.github.io/iptv/categories/kids.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 9 | iptv-org src · США (raw) | US | 1190 | 0 | 87 | [m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 10 | Free-TV/IPTV · Мир (HD) | Мир | 2190 | 5 | 87 | [m3u](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8) | [epg](https://iptvx.one/epg/epg.xml.gz) |
+| 11 | iptv-org · Категория: Детям | Мир | 460 | 0 | 86 | [m3u](https://iptv-org.github.io/iptv/categories/kids.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
 | 12 | iptv-org · Россия | RU | 452 | 0 | 86 | [m3u](https://iptv-org.github.io/iptv/countries/ru.m3u) | [epg](https://iptvx.one/epg/epg.xml.gz) |
-| 13 | iptv-org src · Италия (raw) | IT | 371 | 0 | 85 | [m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 14 | iptv-org src · Испания (raw) | ES | 313 | 0 | 84 | [m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 15 | iptv-org · Германия | DE | 284 | 0 | 84 | [m3u](https://iptv-org.github.io/iptv/countries/de.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
-| 16 | iptv-org · Великобритания | UK | 270 | 0 | 84 | [m3u](https://iptv-org.github.io/iptv/countries/uk.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 13 | iptv-org src · Италия (raw) | IT | 379 | 0 | 85 | [m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 14 | iptv-org src · Испания (raw) | ES | 315 | 0 | 84 | [m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 15 | iptv-org · Великобритания | UK | 284 | 0 | 84 | [m3u](https://iptv-org.github.io/iptv/countries/uk.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
+| 16 | iptv-org · Германия | DE | 284 | 0 | 84 | [m3u](https://iptv-org.github.io/iptv/countries/de.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
 | 17 | iptv-org · Франция | FR | 231 | 0 | 83 | [m3u](https://iptv-org.github.io/iptv/countries/fr.m3u) | [epg](https://epg.kanya.io/us/guide.xml.gz) |
 | 18 | iptv-org · Украина | UA | 157 | 0 | 81 | [m3u](https://iptv-org.github.io/iptv/countries/ua.m3u) | [epg](https://iptvx.one/epg/epg.xml.gz) |
 | 19 | iptv-org src · Украина (raw) | UA | 154 | 16 | 81 | [m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ua.m3u) | [epg](https://iptvx.one/epg/epg.xml.gz) |
